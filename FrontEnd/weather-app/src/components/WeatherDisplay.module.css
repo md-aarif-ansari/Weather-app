@@ -1,0 +1,156 @@
+.container {
+  animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.resultsLabel {
+  font-size: 0.88rem;
+  opacity: 0.6;
+  margin-bottom: 4px;
+}
+
+.cityName {
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.region {
+  opacity: 0.7;
+  font-weight: 500;
+}
+
+.headerRight {
+  text-align: right;
+}
+
+.weatherTitle {
+  font-size: 1.8rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.time {
+  font-size: 0.82rem;
+  opacity: 0.6;
+}
+
+.condition {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+/* Main weather */
+.mainWeather {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.tempBlock {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.tempValue {
+  font-size: 5.2rem;
+  font-weight: 200;
+  letter-spacing: -0.04em;
+}
+
+.tempUnit {
+  font-size: 2rem;
+  font-weight: 300;
+  opacity: 0.75;
+  margin-top: 10px;
+}
+
+/* Detail grid */
+.detailGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+/* Forecast */
+.forecastSection {
+  margin-bottom: 28px;
+}
+
+.sectionTitle {
+  font-size: 0.78rem;
+  font-weight: 700;
+  opacity: 0.6;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.forecastGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(88px, 1fr));
+  gap: 12px;
+}
+
+/* Refresh */
+.refreshRow {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.refreshBtn {
+  padding: 9px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #ecf0f1;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  font-family: inherit;
+}
+
+.refreshBtn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .headerRight {
+    text-align: left;
+  }
+
+  .mainWeather {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tempValue {
+    font-size: 4rem;
+  }
+}

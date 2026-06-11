@@ -1,0 +1,25 @@
+.wrapper {
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.emoji {
+  font-size: 3.5rem;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  opacity: 0.65;
+  line-height: 1.5;
+}

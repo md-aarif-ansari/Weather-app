@@ -1,0 +1,100 @@
+.searchSection {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 22px 28px;
+  margin-bottom: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+}
+
+.searchForm {
+  display: grid;
+  grid-template-columns: 1fr 160px auto;
+  gap: 18px;
+  align-items: flex-end;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  opacity: 0.7;
+  letter-spacing: 0.08em;
+  color: #ecf0f1;
+}
+
+.input,
+.select {
+  padding: 11px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: #ecf0f1;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+.input::placeholder {
+  color: rgba(236, 240, 241, 0.5);
+}
+
+.input:focus,
+.select:focus {
+  border-color: #3498db;
+  background: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.select option {
+  background: #243447;
+  color: #ecf0f1;
+}
+
+.searchBtn {
+  padding: 11px 28px;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(52, 152, 219, 0.35);
+  transition: transform 0.15s, box-shadow 0.15s, opacity 0.2s;
+  letter-spacing: 0.03em;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.searchBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.45);
+}
+
+.searchBtn:active {
+  transform: translateY(0);
+}
+
+.searchBtnDisabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+@media (max-width: 600px) {
+  .searchForm {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .searchBtn {
+    width: 100%;
+  }
+}
